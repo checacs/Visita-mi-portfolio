@@ -108,6 +108,23 @@ Una web con varias apps que se usan desde el navegador, sin instalar nada. Unas 
 
 ---
 
+### 🧾 ERP de contabilidad y facturación para pymes españolas 🔒 🤖
+**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra.
+
+Lo que ya hace, por orden de dificultad:
+
+- **Contabilidad por partida doble con libro diario inmutable.** Un asiento registrado no se edita ni se borra nunca: se anula con su contrario, y los dos se quedan. Eso no es una preferencia de diseño, es lo que exige un libro contable — y lo vigila la propia base de datos, no solo el código.
+- **Facturación con el IVA español de verdad**, que es mucho más que un 21 %: tipos por cliente y por producto, recargo de equivalencia, descuento por pronto pago, inversión del sujeto pasivo, operaciones intracomunitarias y exportaciones. Cada una va a una casilla distinta y unas pocas van a declaraciones distintas.
+- **Modelos 303 y 349 con su fichero de presentación**, el de posiciones fijas que acepta la Agencia Tributaria, escrito según el diseño de registro oficial del ejercicio — no un informe bonito en pantalla.
+- **Cierre del ejercicio, aplicación del resultado y reapertura**, con los tres asientos que toca y los informes sabiendo cuáles excluir.
+- **Conciliación bancaria** importando el extracto en el formato que descarga cualquier banco español, casando cada línea con su apunte y pudiendo registrar el asiento que falte desde ahí mismo.
+
+**Más de 1.100 tests unitarios y 170 de integración contra una base de datos real**, y un registro de decisiones donde cada una está escrita con su porqué y la medición que la justifica.
+
+Lo que me ha enseñado, y no es técnico: en un programa de contabilidad **lo caro no es escribir el fichero, es decidir en qué casilla cae cada importe**. Dos filas idénticas en la base pueden ser cosas distintas según de qué lado esté la operación, y un atajo que cuadra la pantalla principal descuadra una declaración tres meses después, sin dar ni un error.
+
+---
+
 ### 🩺 Asistente veterinario de apoyo al diagnóstico 🔒 🤖
 **En desarrollo.** El veterinario describe un caso y la herramienta le devuelve diagnósticos diferenciales y opciones de tratamiento **sacados únicamente de una biblioteca de obras de referencia veterinarias**, cada afirmación con su libro, su edición y su **página**. La decisión clínica es siempre del veterinario.
 
