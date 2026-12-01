@@ -115,6 +115,17 @@ Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027
 
 ---
 
+### 🐾 El universo BloxPet — [bloxpet.cheknologies.com.es](https://bloxpet.cheknologies.com.es/) 🔒 🤖
+**Tu imaginación tiene poderes.** Un pequeño mundo de fantasía donde las criaturas no vienen hechas: las inventatu hijo. Las diseña, las colecciona y las saca a combatir.
+
+**Pensado para niños y para jugar en familia**: se juega desde el navegador, sin instalar nada.
+
+Qué criaturas hay, qué saben hacer y qué pasa cuando dos se encuentran en la arena o las historias con las que puedes interactuar no las voy a contar aquí. **[Entra y descúbrelo →](https://bloxpet.cheknologies.com.es/)**
+
+En desarrollo aunque funcional.
+
+---
+
 ## 🧰 Otros proyectos
 
 - **🤝 CodeConsensus** 🔒 🤖 — varias IAs locales debaten un problema, una propone código y las demás lo critican y votan; nada se da por bueno si no pasa sus tests y su linter en un sandbox de verdad.
@@ -122,7 +133,6 @@ Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027
 - **📣 Agente de visibilidad** 🔒 🤖 — redacta las publicaciones de la marca, yo las apruebo a mano y entonces las publica él solo en LinkedIn, Instagram y Facebook según calendario.
 - **🎨 Generación de imágenes en local** 🤖 — modelos de difusión corriendo en mi propia GPU, con un chat propio por delante, para no pagar por un servicio de imágenes.
 - **💬 Mensajería interna de clínica** 🔒 🤖 — chat en tiempo real para una clínica veterinaria, con los mensajes y las imágenes cifrados.
-- **🧩 Juegos Blox** 🔒 🤖 — BloxPet, MemeForge y Arena, desplegados en el homelab.
 
 ---
 
