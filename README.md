@@ -90,6 +90,24 @@ El CRM/ERP interno y el RAG de Facturas no están en un PaaS de terceros: viven 
 
 
 
+### 🧰 MicroApps — [apps.cheknologies.com.es](https://apps.cheknologies.com.es) 🔒
+
+Una web con varias apps que se usan desde el navegador, sin instalar nada. Unas están enfocadas a **profesionales y autónomos** y otras son de **uso general**.
+
+**Para profesionales y autónomos**
+
+- **Mis clientes** — la libreta de clientes de verdad: lo que hablaste con cada uno, qué toca hacer con él y cuándo, y la lista entera en un Excel cuando haga falta
+- **Vencimientos** — seguros, ITV, revisiones, contratos y licencias; se apuntan una vez y avisan por correo 30 días antes, 7, el día antes y el mismo día
+
+**Para cualquiera**
+
+- **Impostor** — juego de palabras para un grupo con un solo móvil
+- **Estudia con tu mascota** — temporizador de estudio con una mascota que crece mientras no tocas el móvil
+- **Cuentas claras** — reparto de los gastos de una cena o un viaje por enlace, sin que los demás instalen nada
+- **Equipos** — sorteo de equipos y turnos
+
+---
+
 ### 🩺 Asistente veterinario de apoyo al diagnóstico 🔒 🤖
 **En desarrollo.** El veterinario describe un caso y la herramienta le devuelve diagnósticos diferenciales y opciones de tratamiento **sacados únicamente de una biblioteca de obras de referencia veterinarias**, cada afirmación con su libro, su edición y su **página**. La decisión clínica es siempre del veterinario.
 
