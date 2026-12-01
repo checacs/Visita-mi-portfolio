@@ -130,7 +130,7 @@ Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027
 
 - **🤝 CodeConsensus** 🔒 🤖 — varias IAs locales debaten un problema, una propone código y las demás lo critican y votan; nada se da por bueno si no pasa sus tests y su linter en un sandbox de verdad.
 - **🎲 [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game)** 🤖 — Trabajo Fin de Máster: una partida de rol dirigida por IA, con las reglas de combate aplicadas por código y no dejadas al criterio del modelo. **Repo público.**
-- **🗣️ Jarvis — asistente de voz para Windows** 🤖 — se le habla y abre programas, mueve ventanas entre monitores, escribe al dictado, crea documentos y lanza proyectos en el IDE. Transcripción, modelo y voz, todo en local. Python.
+- **🗣️ Jarvis — asistente de voz para Windows** 🔒 🤖 — se le habla y abre programas, mueve ventanas entre monitores, escribe al dictado, crea documentos y lanza proyectos en el IDE. Transcripción, modelo y voz, todo en local. Python.
 - **📣 Agente de visibilidad** 🔒 🤖 — redacta las publicaciones de la marca, yo las apruebo a mano y entonces las publica él solo en LinkedIn, Instagram y Facebook según calendario.
 - **🎨 Generación de imágenes en local** 🤖 — modelos de difusión corriendo en mi propia GPU, con un chat propio por delante, para no pagar por un servicio de imágenes.
 - **💬 Mensajería interna de clínica** 🔒 🤖 — chat en tiempo real para una clínica veterinaria, con los mensajes y las imágenes cifrados.
