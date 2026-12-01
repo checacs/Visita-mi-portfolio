@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
@@ -20,43 +21,36 @@
 
 Programo desde hace unos meses por mi cuenta una vez terminado el Grado Superior de DAM, con proyectos reales de principio a fin: backend, frontend web, apps móviles e integraciones con IA. Ahora mismo estoy formándome en **AL (Business Central)**, así que si buscas a alguien que aprende rápido y con dedicación, aquí tienes prueba de ello.
 
-Tambien tengo una especialidad de Desarrollo con IA en Big School, con el que he desarrollado aplicaciones aplicando todos los conocimientos adquiridos y los nuevos que he ido aprendiendo por el camino, aunque me falta mucho camino para acabar desarrollando como un senior.
+También tengo una especialidad de Desarrollo con IA en Big School, con el que he desarrollado aplicaciones aplicando todos los conocimientos adquiridos y los nuevos que he ido aprendiendo por el camino, aunque me falta mucho camino para acabar desarrollando como un senior.
 
-La mayoría de mis repositorios son **privados** (código de clientes/proyectos propios), pero aquí abajo tienes el detalle real de cada uno. Si quieres ver código, escríbeme y te doy acceso.
+La mayoría de mis repositorios son **privados** (código de clientes/proyectos propios), pero aquí abajo tienes el detalle real de cada uno. Si quieres ver código, escríbeme y te doy acceso. Abiertos ya: [cs2Project](https://github.com/checacs/cs2Project), [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game), [gestión documental con LLM](https://github.com/checacs/Gestion_Documental_base_LLM_OpenAI) y [ejercicios de Java desde cero](https://github.com/checacs/Ejercicios_desde_0_Java).
 
 ---
 
 ### 🐾 VetClinic — TFG
-Mi primer proyecto y al que mas cariño le tengo ya que esta desarrollado enteramente por mi con muchisimas horas dedicadas(quebraderos de cabeza y mucha ansiedad hasta conseguir un resultado optimo) y para un sector que me toca muy de cerca.
+Mi primer proyecto y al que más cariño le tengo ya que está desarrollado enteramente por mí con muchísimas horas dedicadas (quebraderos de cabeza y mucha ansiedad hasta conseguir un resultado óptimo) y para un sector que me toca muy de cerca.
 
-Suite de tres repos: `apiclinica` (NestJS + MongoDB, JWT + roles Admin/Trabajador/Cliente, módulo de IA con vector store de OpenAI), `clinica_crud` (panel Angular) y `appMovil` (app Ionic/Angular para clientes, con chat IA). Trabajo Fin de Grado — proyecto académico, sin el mismo proceso de specs que los de arriba.
+Suite de tres repos: `apiclinica` (NestJS + MongoDB, JWT + roles Admin/Trabajador/Cliente, módulo de IA con vector store de OpenAI), `clinica_crud` (panel Angular) y `appMovil` (app Ionic/Angular para clientes, con chat IA). Trabajo Fin de Grado — proyecto académico, sin el mismo proceso de specs que los demás.
 
 ---
 
 ### 🔫 CS2 Skins — [cs2Project](https://github.com/checacs/cs2Project)
 Proyecto de clase de 2º de DAM, hecho **enteramente a mano, sin IA**: lo usé para aprender Ionic y Angular desde la base, entendiendo cada línea (el código está lleno de mis propios comentarios explicando el porqué de cada paso).
 
-App móvil híbrida (**Ionic 8 + Angular 20 standalone + Capacitor 7**, compilada para Android) para explorar el catálogo de skins de Counter-Strike 2 consumiendo la API pública de ByMykel/CSGO-API.
-
-- Pantalla de inicio con 6 categorías (rifles, pistolas, SMGs, cuchillos, guantes y pesadas) que navegan a una ruta dinámica `/categorias/:type` con lazy loading
-- Listado filtrado por categoría con **scroll infinito** (carga de 20 en 20) y **buscador en tiempo real** por nombre
-- Ficha de detalle en modal (imagen, tipo de arma, StatTrak™) y lista de favoritos
-- Servicios separados para datos (`HttpClient` + RxJS) y notificaciones toast, con tipado completo de la respuesta de la API
+App móvil para Android que explora el catálogo de skins de Counter-Strike 2 por categorías, con buscador, scroll infinito y favoritos. Ionic + Angular + Capacitor.
 
 ---
 
 ## 🤖 Cómo trabajo con IA
+Los proyectos marcados con 🤖 están construidos con IA como colaborador de desarrollo, no como autocompletado. El proceso es siempre el mismo y queda en el propio repo:
 
-Los proyectos marcados con 🤖 están construidos con IA como colaborador de desarrollo, no como autocompletado. El proceso es siempre el mismo, y es verificable en el propio repo:
+- **Se especifica antes de programar**: objetivo, quién lo usa y criterios de aceptación numerados. La spec manda; si algo no encaja al implementar, se cambia la spec primero.
+- **Por fases cerradas**: no se empieza la siguiente hasta que la anterior está hecha, probada y comiteada aparte.
+- **TDD de verdad**, no tests al final.
+- **Arquitectura hexagonal** en todos: cambiar de proveedor —modelo de IA, base de datos, pasarela de pago— es escribir un adaptador, no tocar el negocio.
+- **Y lo que no se ha medido, no se afirma.** Cada decisión queda escrita con su porqué y la medición que la justifica.
 
-- **Spec-driven development.** Cada funcionalidad se especifica antes de tocar código: objetivo, quién la usa, comportamiento esperado en formato Given/When/Then, y criterios de aceptación numerados (`CA-1`, `CA-2`...). La spec es la fuente de verdad — si algo no encaja al implementar, se actualiza la spec primero. Solo en el ERP interno de ChekNologies esto son **más de 3.500 líneas de specs** repartidas en 5 documentos (pedidos/stock, presupuestos, app móvil, RRHH, contabilidad).
-- **Desarrollo por fases cerradas.** Nunca se empieza la fase N+1 sin que la N esté implementada, verificada con tests y comiteada por separado. El proyecto D&D con IA Master tiene 10 documentos de diseño (01–10) siguiendo este esquema.
-- **TDD estricto**, no solo tests al final: dominio y casos de uso se desarrollan en rojo-verde-refactor, con dobles/fakes en memoria para no depender de infraestructura real en los tests. Ejemplos con número real de tests: TPV Tienda (234 unitarios API + 68 web + 41 de integración contra Mongo real), ERP interno (48 JUnit5 + 7 Mockito), D&D (`FakeDiceRoller` y otros dobles en domain/application).
-- **Arquitectura hexagonal / Clean Architecture como norma, no como excusa**: `domain/` sin una sola dependencia de framework, `application/` con casos de uso y los puertos que ellos mismos definen, `infrastructure/` con los adaptadores reales. Cambiar de proveedor (LLM, base de datos, sandbox de ejecución) es escribir un adaptador nuevo, no tocar el dominio.
-- **Auditorías de seguridad explícitas y testeadas**, no solo "debería funcionar": por ejemplo, en el TPV hay un test que demuestra que la autenticación de página nunca sustituye a la autenticación de la API de datos, llamando a la API sin la cabecera esperada.
-- **Prompts de arranque estructurados y documentados** (contexto y rol, tarea, especificaciones, criterios de calidad, formato de respuesta esperado) en vez de pedir "hazme una web de..." — quedan en el propio repo como parte del proceso, no se tiran.
-
-Ejemplo de hasta dónde llega esto: **CodeConsensus** — un proyecto que automatiza literalmente este mismo proceso de revisión: varias IAs locales debaten un problema, una propone código, otras lo critican y votan, y nada se declara "consensuado" si no pasa sus tests y su linter en un sandbox real.
+Hasta dónde llega esto: **CodeConsensus** —ahí abajo— automatiza este mismo proceso de revisión con varias IAs discutiendo entre ellas.
 
 ---
 
@@ -65,102 +59,82 @@ Ejemplo de hasta dónde llega esto: **CodeConsensus** — un proyecto que automa
 Tres repos independientes que forman el mismo producto: captación (web + agente de voz IA), gestión interna (ERP) y trabajo en calle (app móvil).
 
 ### 🌐 Web ChekNologies 🤖
-Landing page en Next.js (App Router) + TypeScript, sin librerías de UI — CSS puro con variables de marca. Integra un **agente de voz/chat con IA (Retell)**: dos rutas de API propias hacen de proxy para que la API key de Retell nunca llegue al navegador; si faltan las variables de entorno, el propio widget lo avisa en el chat en vez de fallar en silencio. Los leads que capta el agente de voz llegan directamente al ERP interno vía webhook.
+Landing page en Next.js (App Router) + TypeScript, sin librerías de UI — CSS puro con variables de marca. Integra un **agente de voz y chat con IA** —Retell o ElevenLabs, intercambiables sin tocar la web— y los leads que capta llegan solos al ERP interno. Tiene además un blog propio que publica por calendario.
 
 ### 🏢 CRM/ERP interno 🤖 (`demo-crm-erp`)
-Panel interno para gestionar los leads del agente de voz, clientes, proveedores, productos con inventario, pedidos y facturación interna.
+Panel interno para gestionar los leads que entran por el agente de voz, más clientes, proveedores, productos con inventario, pedidos y facturación.
 
-- **Backend:** Spring Boot 3 (Java 21) + Maven — dominio con TDD (`Familia`, `Cliente`, `Proveedor`, `Producto` con reglas de stock, `Lead`, `Pedido`, `Factura`), casos de uso `ConfirmarPedidoVenta`/`ConfirmarPedidoCompra` con puertos + Mockito, migraciones Flyway (8 ficheros SQL) y repositorios JDBC reales contra Postgres
-- **Frontend:** Next.js + TypeScript, cliente puro de la API sin lógica de negocio propia
-- Empezó entero en Next.js/Node y se **rehízo el backend en Spring Boot** a propósito, para acercarlo al stack real de un puesto de backend Java — decisión documentada, no casualidad
-- Monorepo con Docker Compose (`db` + `api` + `web`), cada carpeta con su propio Dockerfile
-- Reglas de confirmación de pedido con lógica real: una venta sin stock suficiente en **cualquier** línea no confirma nada ("todo o nada"); una compra nunca falla por stock
+Empezó entero en Next.js y **rehice el backend en Spring Boot a propósito**, para acercarlo al stack real de un puesto de backend Java — decisión documentada, no casualidad.
+
+Java + Spring Boot + PostgreSQL, con el panel en Next.js.
 
 ### 📱 CRM Móvil 🤖
-App Android (Expo/React Native) para que el equipo comercial consulte leads, clientes y agenda desde la calle — nada de productos, pedidos ni facturación, ni para el admin (alcance recortado a propósito y documentado en la spec del ERP).
+App Android para que el equipo comercial consulte leads, clientes y agenda desde la calle. Cada comercial tiene su propia sesión, revocable sin tocar a los demás, y según el rol se entra o no se entra aunque la contraseña sea correcta.
 
-- Autenticación por sesión propia (no JWT compartido): token individual por comercial, revocable desde base de datos sin afectar a los demás, cifrado en el dispositivo (`expo-secure-store`)
-- Permisos por rol: comercial/admin entran, contabilidad/logística reciben 403 aunque la contraseña sea correcta
-- Decisión documentada y deliberada de **no usar librería de navegación** (tres pestañas con `useState`) para no arriesgar la compilación con el SDK de Expo
+Expo / React Native.
 
 ### 🖥️ Infraestructura propia: todo el ecosistema corre en mi homelab
-El CRM/ERP interno y el RAG de Facturas no están en un PaaS de terceros: viven en un servidor propio (Ubuntu Server) que monté y administro yo — Docker + **Coolify** como PaaS autogestionado (alternativa casera a Render/Vercel) y **Cloudflare Tunnel** para exponerlos por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel para no arriesgar la disponibilidad de lo que ve un cliente — control propio donde aporta valor, gestionado donde importa la fiabilidad.
+Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con Ubuntu Server que monté y administro yo, expuesto por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel, para no arriesgar la disponibilidad de lo que ve un cliente.
 
 ---
 
-
-
-### 🧰 MicroApps — [apps.cheknologies.com.es](https://apps.cheknologies.com.es) 🔒
-
-Una web con varias apps que se usan desde el navegador, sin instalar nada. Unas están enfocadas a **profesionales y autónomos** y otras son de **uso general**.
-
-**Para profesionales y autónomos**
-
-- **Mis clientes** — la libreta de clientes de verdad: lo que hablaste con cada uno, qué toca hacer con él y cuándo, y la lista entera en un Excel cuando haga falta
-- **Vencimientos** — seguros, ITV, revisiones, contratos y licencias; se apuntan una vez y avisan por correo 30 días antes, 7, el día antes y el mismo día
-
-**Para cualquiera**
-
-- **Impostor** — juego de palabras para un grupo con un solo móvil
-- **Estudia con tu mascota** — temporizador de estudio con una mascota que crece mientras no tocas el móvil
-- **Cuentas claras** — reparto de los gastos de una cena o un viaje por enlace, sin que los demás instalen nada
-- **Equipos** — sorteo de equipos y turnos
-
----
+## 🧪 Más productos propios
 
 ### 🧾 ERP de contabilidad y facturación para pymes españolas 🔒 🤖
-**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra.
+**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra. Está hecho a imagen del núcleo de **Microsoft Dynamics 365 Business Central** con localización española, así que es también con lo que estoy aprendiendo cómo funciona un ERP por dentro mientras me formo en AL.
 
-Lo que ya hace, por orden de dificultad:
+Lleva el IVA español entero —no solo el 21 %: recargo de equivalencia, inversión del sujeto pasivo, intracomunitarias y exportaciones—, los **modelos 303 y 349 con su fichero oficial de presentación**, el cierre del ejercicio y la **conciliación bancaria** del extracto que descarga cualquier banco. El libro diario es inmutable: un asiento no se edita ni se borra nunca, se anula con su contrario y los dos se quedan.
 
-- **Contabilidad por partida doble con libro diario inmutable.** Un asiento registrado no se edita ni se borra nunca: se anula con su contrario, y los dos se quedan. Eso no es una preferencia de diseño, es lo que exige un libro contable — y lo vigila la propia base de datos, no solo el código.
-- **Facturación con el IVA español de verdad**, que es mucho más que un 21 %: tipos por cliente y por producto, recargo de equivalencia, descuento por pronto pago, inversión del sujeto pasivo, operaciones intracomunitarias y exportaciones. Cada una va a una casilla distinta y unas pocas van a declaraciones distintas.
-- **Modelos 303 y 349 con su fichero de presentación**, el de posiciones fijas que acepta la Agencia Tributaria, escrito según el diseño de registro oficial del ejercicio — no un informe bonito en pantalla.
-- **Cierre del ejercicio, aplicación del resultado y reapertura**, con los tres asientos que toca y los informes sabiendo cuáles excluir.
-- **Conciliación bancaria** importando el extracto en el formato que descarga cualquier banco español, casando cada línea con su apunte y pudiendo registrar el asiento que falte desde ahí mismo.
+Más de 1.100 tests unitarios y 170 de integración contra base de datos real. TypeScript + Next.js + PostgreSQL.
 
-**Más de 1.100 tests unitarios y 170 de integración contra una base de datos real**, y un registro de decisiones donde cada una está escrita con su porqué y la medición que la justifica.
+---
 
-Lo que me ha enseñado, y no es técnico: en un programa de contabilidad **lo caro no es escribir el fichero, es decidir en qué casilla cae cada importe**. Dos filas idénticas en la base pueden ser cosas distintas según de qué lado esté la operación, y un atajo que cuadra la pantalla principal descuadra una declaración tres meses después, sin dar ni un error.
+### 🧰 MicroApps — [apps.cheknologies.com.es](https://apps.cheknologies.com.es) 🔒 🤖
+Una web con varias apps que se usan desde el navegador, sin instalar nada: una cuenta, carrito y **pago real con PayPal**. En producción.
+
+**Para profesionales y autónomos** — *Mis clientes*, la libreta de clientes de verdad (lo que hablaste con cada uno y qué toca hacer con él), y *Vencimientos*, que avisa por correo antes de que caduquen seguros, ITV, revisiones o contratos.
+
+**Para cualquiera** — *Impostor*, *Estudia con tu mascota*, *Cuentas claras* y *Equipos*.
+
+TypeScript + SQLite, en mi homelab.
+
+---
+
+### 📈 Broker — inversión automatizada 🔒 🤖
+Sistema que aplica una estrategia de inversión por su cuenta y enseña en todo momento qué hace y por qué. **Ninguna variante opera con dinero real**: están midiéndose en papel, en paralelo, para saber si la estrategia aguanta antes de arriesgar nada. Proyecto de aprendizaje con capital pequeño — no es asesoramiento financiero ni promete beneficios.
+
+Java 25 + Spring Boot 4, en mi homelab.
 
 ---
 
 ### 🩺 Asistente veterinario de apoyo al diagnóstico 🔒 🤖
 **En desarrollo.** El veterinario describe un caso y la herramienta le devuelve diagnósticos diferenciales y opciones de tratamiento **sacados únicamente de una biblioteca de obras de referencia veterinarias**, cada afirmación con su libro, su edición y su **página**. La decisión clínica es siempre del veterinario.
 
-Lo que define este proyecto no es lo que hace: es lo que se niega a hacer.
-
-- **Cero invención.** Lo que no se puede señalar en una página concreta de un libro no se guarda y no se responde. Las dosis se reproducen literalmente, con sus unidades, sin recalcular ni convertir.
-- **Si dos libros discrepan, se enseñan las dos posturas con sus dos citas.** No se elige una por el lector.
-- **Si la biblioteca no da para contestar, la respuesta es que no da**, diciendo qué falta. Un asistente clínico que rellena huecos con lo que el modelo "sabe" es peor que no tener asistente, porque el hueco sale con aspecto de dato.
-- **Nada sale a internet**: ni la biblioteca, ni los casos consultados, ni el procesamiento.
-
-Y una regla de trabajo que en este proyecto vale media herramienta: **lo que no se ha medido, no se afirma.** Cada decisión queda registrada con la medición que la justifica, y lo que es una suposición se marca como suposición. Por fases cerradas, con tests y commit propio en cada una.
+Lo que define este proyecto no es lo que hace: es lo que se niega a hacer. Lo que no se puede señalar en una página concreta de un libro no se responde; si dos libros discrepan se enseñan las dos posturas; y si la biblioteca no da para contestar, la respuesta es que no da. Nada sale a internet: ni la biblioteca, ni los casos consultados.
 
 ---
 
 ### 📄 RAG de Facturas con IA 🔒 🤖
-Banco de pruebas del módulo de IA documental de ChekNologies: sube facturas, las indexa y responde preguntas sobre ellas en lenguaje natural, con un mapa visual de los vectores.
+Banco de pruebas del módulo de IA documental de ChekNologies: subes facturas, las indexa y responde preguntas sobre ellas en lenguaje natural, con un mapa visual para ver cómo se agrupan los documentos. Lee también las escaneadas.
 
-- **Backend:** Python + FastAPI, **arquitectura hexagonal** (`domain/` sin dependencias, `application/` con puertos y casos de uso, `infrastructure/` con los adaptadores reales) · `main.py` como único composition root
-- **Lectura inteligente de PDFs:** si el PDF tiene texto real se extrae con `pypdf` sin coste; si es un escaneado o una imagen, cada página pasa por **GPT-4o Vision** (hasta 20 páginas por documento, para acotar el gasto)
-- **Búsqueda:** embeddings (`text-embedding-3-small`) sobre **ChromaDB**; al modelo le llega la factura completa relevante, no fragmentos sueltos, para no perder datos como el importe total — y hay una vista que muestra exactamente qué texto quedó indexado
-- **Mapa vectorial** de las facturas con UMAP, para inspeccionar visualmente cómo se agrupan
-- **Seguridad real, no de fachada:** cookie de sesión firmada (`HttpOnly`, `Secure`, `SameSite=Strict`) que caduca a los 5 min de inactividad, verificada en **cada ruta de datos** de la API (no solo en la página de login) más una clave interna que añade nginx en el proxy web→api; límite de 10 intentos de login por minuto
-- **75 tests** (pytest) con un cliente de OpenAI falso, sin red ni coste real en los tests
-- Desplegado en mi homelab (ver más arriba), integrado con el ERP de ChekNologies (comparte clave de OpenAI)
+Python + FastAPI, en mi homelab e integrado con el ERP interno.
 
 ### 🛒 TPV Tienda 🔒 🤖
-Punto de venta con control de stock para un único PC con Windows, con instalador propio.
-Tambien se encuentra desplegado en mi homelab, ya que existen las dos opciones.
+Punto de venta con control de stock para un PC con Windows, con **instalador nativo propio**: doble clic y se queda corriendo como servicio, sin pedirle nada a quien lo usa. Emite tickets y facturas en PDF y lee códigos de barras. También está desplegado en el homelab, porque existen las dos opciones.
 
-- NestJS (API) + web (BFF) sobre **Clean Architecture** (`domain` sin dependencias de framework, `application`, `infrastructure`)
-- MongoDB con transacciones reales (replica set), migraciones versionadas
-- Emisión de tickets/facturas en PDF, lectura por código de barras
-- **Instalador nativo de Windows** con Inno Setup + servicio WinSW
-- Suite de tests seria: 234 unitarios (API) + 68 (web) + 41 de integración contra Mongo real
-- Preparado de cara a la normativa **Veri\*Factu** (obligatoria en España en 2027)
+Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027. NestJS + MongoDB.
 
+---
+
+## 🧰 Otros proyectos
+
+- **🤝 CodeConsensus** 🔒 🤖 — varias IAs locales debaten un problema, una propone código y las demás lo critican y votan; nada se da por bueno si no pasa sus tests y su linter en un sandbox de verdad.
+- **🎲 [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game)** 🤖 — Trabajo Fin de Máster: una partida de rol dirigida por IA, con las reglas de combate aplicadas por código y no dejadas al criterio del modelo. **Repo público.**
+- **🗣️ Jarvis — asistente de voz para Windows** 🤖 — se le habla y abre programas, mueve ventanas entre monitores, escribe al dictado, crea documentos y lanza proyectos en el IDE. Transcripción, modelo y voz, todo en local. Python.
+- **📣 Agente de visibilidad** 🔒 🤖 — redacta las publicaciones de la marca, yo las apruebo a mano y entonces las publica él solo en LinkedIn, Instagram y Facebook según calendario.
+- **🎨 Generación de imágenes en local** 🤖 — modelos de difusión corriendo en mi propia GPU, con un chat propio por delante, para no pagar por un servicio de imágenes.
+- **💬 Mensajería interna de clínica** 🔒 🤖 — chat en tiempo real para una clínica veterinaria, con los mensajes y las imágenes cifrados.
+- **🧩 Juegos Blox** 🔒 🤖 — BloxPet, MemeForge y Arena, desplegados en el homelab.
 
 ---
 
