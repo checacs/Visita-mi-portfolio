@@ -56,7 +56,7 @@ Los proyectos marcados con 🤖 están construidos con IA como colaborador de de
 - **Auditorías de seguridad explícitas y testeadas**, no solo "debería funcionar": por ejemplo, en el TPV hay un test que demuestra que la autenticación de página nunca sustituye a la autenticación de la API de datos, llamando a la API sin la cabecera esperada.
 - **Prompts de arranque estructurados y documentados** (contexto y rol, tarea, especificaciones, criterios de calidad, formato de respuesta esperado) en vez de pedir "hazme una web de..." — quedan en el propio repo como parte del proceso, no se tiran.
 
-Ejemplo de hasta dónde llega esto: **CodeConsensus** (detalle completo más abajo) — un proyecto que automatiza literalmente este mismo proceso de revisión: varias IAs locales debaten un problema, una propone código, otras lo critican y votan, y nada se declara "consensuado" si no pasa sus tests y su linter en un sandbox real.
+Ejemplo de hasta dónde llega esto: **CodeConsensus** — un proyecto que automatiza literalmente este mismo proceso de revisión: varias IAs locales debaten un problema, una propone código, otras lo critican y votan, y nada se declara "consensuado" si no pasa sus tests y su linter en un sandbox real.
 
 ---
 
@@ -89,6 +89,20 @@ El CRM/ERP interno y el RAG de Facturas no están en un PaaS de terceros: viven 
 ---
 
 
+
+### 🩺 Asistente veterinario de apoyo al diagnóstico 🔒 🤖
+**En desarrollo.** El veterinario describe un caso y la herramienta le devuelve diagnósticos diferenciales y opciones de tratamiento **sacados únicamente de una biblioteca de obras de referencia veterinarias**, cada afirmación con su libro, su edición y su **página**. La decisión clínica es siempre del veterinario.
+
+Lo que define este proyecto no es lo que hace: es lo que se niega a hacer.
+
+- **Cero invención.** Lo que no se puede señalar en una página concreta de un libro no se guarda y no se responde. Las dosis se reproducen literalmente, con sus unidades, sin recalcular ni convertir.
+- **Si dos libros discrepan, se enseñan las dos posturas con sus dos citas.** No se elige una por el lector.
+- **Si la biblioteca no da para contestar, la respuesta es que no da**, diciendo qué falta. Un asistente clínico que rellena huecos con lo que el modelo "sabe" es peor que no tener asistente, porque el hueco sale con aspecto de dato.
+- **Nada sale a internet**: ni la biblioteca, ni los casos consultados, ni el procesamiento.
+
+Y una regla de trabajo que en este proyecto vale media herramienta: **lo que no se ha medido, no se afirma.** Cada decisión queda registrada con la medición que la justifica, y lo que es una suposición se marca como suposición. Por fases cerradas, con tests y commit propio en cada una.
+
+---
 
 ### 📄 RAG de Facturas con IA 🔒 🤖
 Banco de pruebas del módulo de IA documental de ChekNologies: sube facturas, las indexa y responde preguntas sobre ellas en lenguaje natural, con un mapa visual de los vectores.
