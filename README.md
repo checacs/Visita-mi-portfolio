@@ -47,7 +47,7 @@ Hasta dónde llega esto: **CodeConsensus** —ahí abajo— automatiza este mism
 
 ---
 
-## 🧩 Ecosistema ChekNologies — mi estudio de software
+## 🧩 Ecosistema ChekNologies
 
 Tres repos independientes que forman el mismo producto: captación (web + agente de voz IA), gestión interna (ERP) y trabajo en calle (app móvil).
 
@@ -59,7 +59,6 @@ Panel interno para gestionar los leads que entran por el agente de voz, más cli
 
 Empezó entero en Next.js y **rehice el backend en Spring Boot a propósito**, para acercarlo al stack real de un puesto de backend Java — decisión documentada, no casualidad.
 
-Java + Spring Boot + PostgreSQL, con el panel en Next.js.
 
 ### 📱 CRM Móvil 🤖
 App Android para que el equipo comercial consulte leads, clientes y agenda desde la calle. Cada comercial tiene su propia sesión, revocable sin tocar a los demás, y según el rol se entra o no se entra aunque la contraseña sea correcta.
@@ -78,7 +77,7 @@ Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con U
 
 Lleva el IVA español entero —no solo el 21 %: recargo de equivalencia, inversión del sujeto pasivo, intracomunitarias y exportaciones—, los **modelos 303 y 349 con su fichero oficial de presentación**, el cierre del ejercicio y la **conciliación bancaria** del extracto que descarga cualquier banco. El libro diario es inmutable: un asiento no se edita ni se borra nunca, se anula con su contrario y los dos se quedan.
 
-Más de 1.100 tests unitarios y 170 de integración contra base de datos real. TypeScript + Next.js + PostgreSQL.
+Más de 1.100 tests unitarios y 170 de integración contra base de datos real.
 
 ---
 
@@ -89,14 +88,11 @@ Una web con varias apps que se usan desde el navegador, sin instalar nada: una c
 
 **Para cualquiera** — *Impostor*, *Estudia con tu mascota*, *Cuentas claras* y *Equipos*.
 
-TypeScript + SQLite, en mi homelab.
-
 ---
 
 ### 📈 Broker — inversión automatizada 🔒 🤖
 Sistema que aplica una estrategia de inversión por su cuenta y enseña en todo momento qué hace y por qué. **Ninguna variante opera con dinero real**: están midiéndose en papel, en paralelo, para saber si la estrategia aguanta antes de arriesgar nada. Proyecto de aprendizaje con capital pequeño — no es asesoramiento financiero ni promete beneficios.
 
-Java 25 + Spring Boot 4, en mi homelab.
 
 ---
 
@@ -110,12 +106,12 @@ Lo que define este proyecto no es lo que hace: es lo que se niega a hacer. Lo qu
 ### 📄 RAG de Facturas con IA 🔒 🤖
 Banco de pruebas del módulo de IA documental de ChekNologies: subes facturas, las indexa y responde preguntas sobre ellas en lenguaje natural, con un mapa visual para ver cómo se agrupan los documentos. Lee también las escaneadas.
 
-Python + FastAPI, en mi homelab e integrado con el ERP interno.
+Integrado con el ERP interno.
 
 ### 🛒 TPV Tienda 🔒 🤖
 Punto de venta con control de stock para un PC con Windows, con **instalador nativo propio**: doble clic y se queda corriendo como servicio, sin pedirle nada a quien lo usa. Emite tickets y facturas en PDF y lee códigos de barras. También está desplegado en el homelab, porque existen las dos opciones.
 
-Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027. NestJS + MongoDB.
+Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027.
 
 ---
 
