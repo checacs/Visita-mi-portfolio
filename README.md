@@ -66,14 +66,14 @@ App Android para que el equipo comercial consulte leads, clientes y agenda desde
 Expo / React Native.
 
 ### 🖥️ Infraestructura propia: todo el ecosistema corre en mi homelab
-Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con Ubuntu Server que monté y administro yo, expuesto por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel, para no arriesgar la disponibilidad de lo que ve un cliente.
+Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con Ubuntu Server  administrdo por mi, expuesto por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel, para no arriesgar la disponibilidad de lo que ve un cliente.
 
 ---
 
 ## 🧪 Más productos propios
 
 ### 🧾 ERP de contabilidad y facturación para pymes españolas 🔒 🤖
-**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra. Está hecho a imagen del núcleo de **Microsoft Dynamics 365 Business Central** con localización española, así que es también con lo que estoy aprendiendo cómo funciona un ERP por dentro mientras me formo en AL.
+**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra. Está hecho a imagen del núcleo de **Microsoft Dynamics 365 Business Central** con localización española, así que es también con lo que estoy aprendiendo cómo funciona un ERP por dentro.
 
 Lleva el IVA español entero —no solo el 21 %: recargo de equivalencia, inversión del sujeto pasivo, intracomunitarias y exportaciones—, los **modelos 303 y 349 con su fichero oficial de presentación**, el cierre del ejercicio y la **conciliación bancaria** del extracto que descarga cualquier banco. El libro diario es inmutable: un asiento no se edita ni se borra nunca, se anula con su contrario y los dos se quedan.
 
