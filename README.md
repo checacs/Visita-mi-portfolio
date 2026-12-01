@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Jose Carlos 👋</h1>
-<h3 align="center">Desarrollador full-stack · <code>cHeKaDev</code> · aprendiendo AL/Business Central</h3>
+<h3 align="center">Desarrollador full-stack · <code>cHeKaDev</code></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" />
