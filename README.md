@@ -23,7 +23,7 @@ Desarrollo software de principio a fin. Soy Técnico Superior en Desarrollo de A
 
 Antes de dedicarme al desarrollo pasé más de quince años entre sistemas informáticos y producción industrial, nueve de ellos dirigiendo equipos y digitalizando procesos.
 
-La mayoría de mis repositorios son **privados** (código de clientes/proyectos propios), pero aquí abajo tienes el detalle real de cada uno. Si quieres ver código, escríbeme y te doy acceso. Abiertos ya: [cs2Project](https://github.com/checacs/cs2Project), [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game), [gestión documental con LLM](https://github.com/checacs/Gestion_Documental_base_LLM_OpenAI) y [ejercicios de Java desde cero](https://github.com/checacs/Ejercicios_desde_0_Java).
+La mayoría de mis repositorios son **privados** (código de clientes/proyectos propios), pero aquí abajo tienes el detalle real de cada uno. Si quieres ver código, escríbeme y te doy acceso. Abiertos ya: [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game), [gestión documental con LLM](https://github.com/checacs/Gestion_Documental_base_LLM_OpenAI) y [ejercicios de Java desde cero](https://github.com/checacs/Ejercicios_desde_0_Java).
 
 ---
 
@@ -31,13 +31,6 @@ La mayoría de mis repositorios son **privados** (código de clientes/proyectos 
 Mi primer proyecto y al que más cariño le tengo ya que está desarrollado enteramente por mí con muchísimas horas dedicadas (quebraderos de cabeza y mucha ansiedad hasta conseguir un resultado óptimo) y para un sector que me toca muy de cerca.
 
 Suite de tres repos: `apiclinica` (NestJS + MongoDB, JWT + roles Admin/Trabajador/Cliente, módulo de IA con vector store de OpenAI), `clinica_crud` (panel Angular) y `appMovil` (app Ionic/Angular para clientes, con chat IA). Trabajo Fin de Grado — proyecto académico, sin el mismo proceso de specs que los demás.
-
----
-
-### 🔫 CS2 Skins — [cs2Project](https://github.com/checacs/cs2Project)
-Proyecto de clase de 2º de DAM, hecho **enteramente a mano, sin IA**: lo usé para aprender Ionic y Angular desde la base, entendiendo cada línea (el código está lleno de mis propios comentarios explicando el porqué de cada paso).
-
-App móvil para Android que explora el catálogo de skins de Counter-Strike 2 por categorías, con buscador, scroll infinito y favoritos. Ionic + Angular + Capacitor.
 
 ---
 
