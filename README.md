@@ -19,9 +19,9 @@
   <img src="https://img.shields.io/badge/AL%20%2F%20Business%20Central-002050?style=flat&logo=microsoft&logoColor=white" />
 </p>
 
-Programo desde hace unos meses por mi cuenta una vez terminado el Grado Superior de DAM, con proyectos reales de principio a fin: backend, frontend web, apps móviles e integraciones con IA. Ahora mismo estoy formándome en **AL (Business Central)**, así que si buscas a alguien que aprende rápido y con dedicación, aquí tienes prueba de ello.
+Desarrollo software de principio a fin. Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y tengo un Máster en Desarrollo con IA de BigSchool, certificado por la Universidad Isabel I. Desde junio de 2026 trabajo en mi propio estudio, ChekNologies, ayudando a economizar recursos y buscando soluciones a tareas complejas o repetitivas en empresas.
 
-También tengo una especialidad de Desarrollo con IA en Big School, con el que he desarrollado aplicaciones aplicando todos los conocimientos adquiridos y los nuevos que he ido aprendiendo por el camino, aunque me falta mucho camino para acabar desarrollando como un senior.
+Antes de dedicarme al desarrollo pasé más de quince años entre sistemas informáticos y producción industrial, nueve de ellos dirigiendo equipos y digitalizando procesos.
 
 La mayoría de mis repositorios son **privados** (código de clientes/proyectos propios), pero aquí abajo tienes el detalle real de cada uno. Si quieres ver código, escríbeme y te doy acceso. Abiertos ya: [cs2Project](https://github.com/checacs/cs2Project), [D&D con IA como Master](https://github.com/checacs/TFM_dnd_IA-Master_Game), [gestión documental con LLM](https://github.com/checacs/Gestion_Documental_base_LLM_OpenAI) y [ejercicios de Java desde cero](https://github.com/checacs/Ejercicios_desde_0_Java).
 
