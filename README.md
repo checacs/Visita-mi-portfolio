@@ -66,18 +66,20 @@ App Android para que el equipo comercial consulte leads, clientes y agenda desde
 Expo / React Native.
 
 ### 🖥️ Infraestructura propia: todo el ecosistema corre en mi homelab
-Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con Ubuntu Server  administrdo por mi, expuesto por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel, para no arriesgar la disponibilidad de lo que ve un cliente.
+Casi nada de esto vive en un PaaS de terceros: corre en un servidor propio con Ubuntu Server administrado por mí, expuesto por HTTPS sin abrir ni un puerto del router. La web pública se queda deliberadamente en Vercel, para no arriesgar la disponibilidad de lo que ve un cliente.
 
 ---
 
 ## 🧪 Más productos propios
 
-### 🧾 ERP de contabilidad y facturación para pymes españolas 🔒 🤖
-**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: cada factura, cada cobro y cada cierre dejan su asiento, y el libro diario cuadra. Está hecho a imagen del núcleo de **Microsoft Dynamics 365 Business Central** con localización española, así que es también con lo que estoy aprendiendo cómo funciona un ERP por dentro.
+### 🧾 BCMio — ERP de contabilidad y facturación para pymes españolas 🔒 🤖
+**En desarrollo activo, y el más grande de todos.** Un programa de gestión con la contabilidad de verdad debajo: contabilidad, ventas, compras, inventario y tesorería, donde cada factura, cada cobro y cada cierre dejan su asiento y el libro diario cuadra. Está hecho a imagen del núcleo de **Microsoft Dynamics 365 Business Central** con localización española, así que es también con lo que estoy aprendiendo cómo funciona un ERP por dentro.
 
-Lleva el IVA español entero —no solo el 21 %: recargo de equivalencia, inversión del sujeto pasivo, intracomunitarias y exportaciones—, los **modelos 303 y 349 con su fichero oficial de presentación**, el cierre del ejercicio y la **conciliación bancaria** del extracto que descarga cualquier banco. El libro diario es inmutable: un asiento no se edita ni se borra nunca, se anula con su contrario y los dos se quedan.
+Lleva el IVA español entero —no solo el 21 %: recargo de equivalencia, inversión del sujeto pasivo, intracomunitarias, exportaciones, importaciones con DUA y bienes de inversión—, los **modelos 303, 349, 111 y 190 con su fichero oficial de presentación**, los **libros registro de facturas expedidas y recibidas con el XML del suministro inmediato (SII)**, la retención de IRPF, el cierre del ejercicio y la **conciliación bancaria** del extracto que descarga cualquier banco.
 
-Más de 1.100 tests unitarios y 170 de integración contra base de datos real.
+Las facturas se corrigen como manda la ley: abonos totales o parciales, rectificar solo el precio, un abono que rectifica varias facturas, rappels por volumen y la modificación de la base por impago o concurso del cliente. El libro diario es inmutable: un asiento no se edita ni se borra nunca, se anula con su contrario y los dos se quedan. Cada usuario ve solo las áreas que tiene asignadas.
+
+Más de 2.100 tests unitarios y más de 300 de integración contra base de datos real.
 
 ---
 
@@ -116,7 +118,7 @@ Preparado de cara a la normativa **Veri\*Factu**, obligatoria en España en 2027
 ---
 
 ### 🐾 El universo BloxPet — [bloxpet.cheknologies.com.es](https://bloxpet.cheknologies.com.es/) 🔒 🤖
-**Tu imaginación tiene poderes.** Un pequeño mundo de fantasía donde las criaturas no vienen hechas: las inventatu hijo. Las diseña, las colecciona y las saca a combatir.
+**Tu imaginación tiene poderes.** Un pequeño mundo de fantasía donde las criaturas no vienen hechas: las inventa tu hijo. Las diseña, las colecciona y las saca a combatir.
 
 **Pensado para niños y para jugar en familia**: se juega desde el navegador, sin instalar nada.
 
@@ -133,6 +135,7 @@ En desarrollo aunque funcional.
 - **📣 Agente de visibilidad** 🔒 🤖 — redacta las publicaciones de la marca, yo las apruebo a mano y entonces las publica él solo en LinkedIn, Instagram y Facebook según calendario.
 - **🎨 Generación de imágenes en local** 🤖 — modelos de difusión corriendo en mi propia GPU, con un chat propio por delante, para no pagar por un servicio de imágenes.
 - **💬 Mensajería interna de clínica** 🔒 🤖 — chat en tiempo real para una clínica veterinaria, con los mensajes y las imágenes cifrados.
+- **🎙️ VoiceNotes** 🔒 🤖 — app Android que graba y transcribe en español **sin conexión**, con Whisper corriendo en el propio móvil: el audio no sale nunca del teléfono y el texto va apareciendo mientras sigues grabando.
 
 ---
 
