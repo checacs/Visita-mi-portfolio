@@ -135,7 +135,7 @@ En desarrollo aunque funcional.
 - **📣 Agente de visibilidad** 🔒 🤖 — redacta las publicaciones de la marca, yo las apruebo a mano y entonces las publica él solo en LinkedIn, Instagram y Facebook según calendario.
 - **🎨 Generación de imágenes en local** 🤖 — modelos de difusión corriendo en mi propia GPU, con un chat propio por delante, para no pagar por un servicio de imágenes.
 - **💬 Mensajería interna de clínica** 🔒 🤖 — chat en tiempo real para una clínica veterinaria, con los mensajes y las imágenes cifrados.
-- **🎙️ VoiceNotes** 🔒 🤖 — app Android que graba y transcribe en español **sin conexión**, con Whisper corriendo en el propio móvil: el audio no sale nunca del teléfono y el texto va apareciendo mientras sigues grabando.
+- **🎙️ Actas** 🔒 🤖 — grabas la reunión desde el móvil y te despreocupas: el teléfono solo graba, y en cuanto hay WiFi sube el audio él solo. En el servidor se transcribe, **se separa quién dice cada cosa** y se devuelve el acta —decisiones, tareas, plan, puntos clave, dudas abiertas y riesgos—, donde **cada punto cita la línea exacta de la conversación en la que se apoya**: las citas que no existen se tiran, y lo que se queda sin ninguna se marca como afirmación del modelo, no de los presentes. Transcripción, separación de voces y redacción del acta corren en mi propia GPU, sin pagar por API.
 
 ---
 
